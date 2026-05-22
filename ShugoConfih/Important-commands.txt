@@ -1,0 +1,6 @@
+nix run  .#shugoNiri
+ nh os switch . -H Shugo
+sudo nixos-rebuild switch --flake .#Shugo
+yazi
+z
+
